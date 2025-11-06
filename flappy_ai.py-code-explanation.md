@@ -50,3 +50,7 @@ It is only used in this code snippet in the step function. A precursory glance a
                 terminated = True
                 break
 ```
+
+### max_steps
+
+This is the most self-explanatory variable of the three. It's just how many steps the RL algorithm goes through before it considers itself successful. It is not used anywhere in the code directly, so the implementation is either left to us or internally by the gymnasium library.
